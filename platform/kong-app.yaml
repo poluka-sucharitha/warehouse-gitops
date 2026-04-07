@@ -13,6 +13,9 @@ spec:
       values: |
         ingressController:
           enabled: true
+          installCRDs: true
+        gateway:
+          enabled: true
         deployment:
           kong:
             enabled: true
